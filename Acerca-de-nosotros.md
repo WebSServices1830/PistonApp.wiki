@@ -5,15 +5,12 @@ Soy Ingeniero de Sistemas de la Pontificia Universidad Javeriana, actualemnte es
 * C++
 * Java
 * Python
-* HTML
 * Javascript
-* .NET
 * PHP
 * C#
 * SQL
 
 ## Esteban Lemus Peña
-
 Soy ingeniero de Sistemas de la Pontificia Universidad Javeriana, actualmente curso 7mo semestre de dicha carrera, estoy iniciando énfasis en construcción de software ademas de estar realizando de manera complementaria el énfasis audiovisual de comunicación social las herramientas de software que se utilizar y lenguajes de programación son:
 * C
 * C++
@@ -25,13 +22,10 @@ Soy ingeniero de Sistemas de la Pontificia Universidad Javeriana, actualmente cu
 * Adobe Premiere 
 
 ## Juan Pablo Castiblanco Jiménez
-
-Soy ingeniero de Sistemas de la Pontificia Universidad Javeriana, actualmente curso 7mo semestre de dicha carrera, estoy iniciando énfasis en construcción de software ademas de estar realizando de manera complementaria el énfasis audiovisual de comunicación social las herramientas de software que se utilizar y lenguajes de programación son:
-* C
+Estudio ingeniería de sistemas y estoy cursando actualmente 9no semestre. Me he orientado más hacia el énfasis de construcción de software y realizo mis complementarias en diseño industrial. Los lenguajes de programación que mejor conozco son:
 * C++
 * Java
 * SQL
-* Adobe Photoshop
-* Adobe Animate 
-* Adobe Ilustrator
-* Adobe Premiere 
+* JavaScript
+* PHP
+
