@@ -1,6 +1,8 @@
 # Acerca de nosotros
 
 ## Álvaro David Pongutá Moreno
+![](https://avatars1.githubusercontent.com/u/41299575?s=150&v=4)
+
 Soy Ingeniero de Sistemas de la Pontificia Universidad Javeriana, actualemnte estoy cursando el 9no semestre. Durante la carrera he realizado dos énfasis, Construcción de Software y Sistemas de Información y he aprendido los siguientes lenguajes de programación:
 * C++
 * Java
