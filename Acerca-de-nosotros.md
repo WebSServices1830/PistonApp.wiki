@@ -11,6 +11,8 @@ Soy Ingeniero de Sistemas de la Pontificia Universidad Javeriana, actualemnte es
 * SQL
 
 ## Esteban Lemus Peña
+![](https://avatars1.githubusercontent.com/u/26074775?s=150&v=4)
+
 Soy ingeniero de Sistemas de la Pontificia Universidad Javeriana, actualmente curso 7mo semestre de dicha carrera, estoy iniciando énfasis en construcción de software ademas de estar realizando de manera complementaria el énfasis audiovisual de comunicación social las herramientas de software que se utilizar y lenguajes de programación son:
 * C
 * C++
