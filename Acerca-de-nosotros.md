@@ -35,3 +35,13 @@ Estudio ingeniería de sistemas y estoy cursando actualmente 9no semestre. Me he
 * JavaScript
 * PHP
 
+## Sebastian Mesa Guzmán
+<img src="https://image.ibb.co/c1azEk/IMG_4716.jpg" 
+         alt="Sebastian Mesa" width="150" height="200" />
+
+Estudio ingeniería de sistemas y estoy cursando actualmente 10mo semestre en la Pontificia Universidad Javeriana. Decidí realizar dos énfasis durante la carrera siendo estos, Arquitectura y construcción de software así como Sistemas de información y gestión. Tengo especial interés por el desarrollo móvil y por el aprendizaje de nuevos lenguajes para aplicar en tecnología y servicios de la actualidad o del futuro. Los lenguajes de programación que mejor conozco son:
+* C, C#, C++
+* Swift
+* Java
+* SQL
+* Python
