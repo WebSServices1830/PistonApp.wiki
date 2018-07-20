@@ -22,6 +22,7 @@ Soy ingeniero de Sistemas de la Pontificia Universidad Javeriana, actualmente cu
 * Adobe Premiere 
 
 ## Juan Pablo Castiblanco Jiménez
+![](https://avatars2.githubusercontent.com/u/30246409?v=4&u=a887583d54297d33c8a6a5e4702dd7ee6dc2cec6&s=150)
 Estudio ingeniería de sistemas y estoy cursando actualmente 9no semestre. Me he orientado más hacia el énfasis de construcción de software y realizo mis complementarias en diseño industrial. Los lenguajes de programación que mejor conozco son:
 * C++
 * Java
