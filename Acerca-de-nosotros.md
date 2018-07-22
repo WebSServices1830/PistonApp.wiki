@@ -47,7 +47,7 @@ Estudio ingeniería de sistemas y estoy cursando actualmente 10mo semestre en la
 * Python
 
 ## Oscar Ronaldo Yañez Lopez
-![](https://ibb.co/mdoRwy)
+![](https://lh3.googleusercontent.com/zuc01vmXQCrqLnhDh8JxqXyTik2vrl9c0ssdiX0trT6Sq1sN3MHVtYGA9KeTRDuTrDpmDHV__1yxvO3mUUOWgPYizviBp8dFmaWvml1QdzgJj-KMGB3u2RCAYTvg6tzjCMIPzLKPj3d4R3KL4fxZIprZfA7cftNKOTLlZskWuzIVl-1ztL2YHi_0HUG6DOtMIA2py7Qd7oPXEhzJO2ZBoFVZXsXyigwdTh1nLExBHKZ5lNeGZF6i-w-28WGwJHMNIV0bsw8oMvQBtBzDrqeyolXWE4fOtC-0IpuGOAvi4cwB-CE3iXpmaoih_4UwfHAXa2h4W6kfZ-6v1QE6KcWNOmq9BLqJD6HuC-n2BFu6td8J_0f1OUK00V5Nzc051JhaYF2QHH-KvX0d3ELPEhlmMLah4B43h8oKeOP-VLwtjD5RB3iK9alIJgKJo9gSnCZS3Xkk2dGLzZ1YgDzQETTkOBz9hRaRx-dr_11emuUOKxDzi2ZTbzmvrScqP9WPsuxiD8KlVq4OLqZ4xAT-1h84MxCOWfumdK8LgFlWKOF9OHQNaKsYaiRbc2qEXSbbJJRtcmGUlMshbGhHFsTwWT7iMQG4-Jjsou9cTsiiBMs=w441-h635-no)
 
 Estudio ingeniería de sistemas y estoy cursando actualmente 9no semestre en la Pontificia Universidad Javeriana. Decidi realizar mi enfasis en construccion de software y mi complementaria en Lenguas. Tengo interes en el desarrollo web y la computacion grafica:
 * C 
