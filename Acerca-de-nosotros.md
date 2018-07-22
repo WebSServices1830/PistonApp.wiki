@@ -45,3 +45,15 @@ Estudio ingeniería de sistemas y estoy cursando actualmente 10mo semestre en la
 * Java
 * SQL
 * Python
+
+## Oscar Ronaldo Yañez Lopez
+![](https://ibb.co/mdoRwy)
+
+Estudio ingeniería de sistemas y estoy cursando actualmente 9no semestre en la Pontificia Universidad Javeriana. Decidi realizar mi enfasis en construccion de software y mi complementaria en Lenguas. Tengo interes en el desarrollo web y la computacion grafica:
+* C 
+* C++
+* R
+* Java
+* SQL
+* JavaScript
+* HTML
