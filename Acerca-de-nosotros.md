@@ -6,11 +6,10 @@
 Soy Ingeniero de Sistemas de la Pontificia Universidad Javeriana, actualemnte estoy cursando el 9no semestre. Durante la carrera he realizado dos énfasis, Construcción de Software y Sistemas de Información y he aprendido los siguientes lenguajes de programación:
 * C++
 * Java
-* Python
-* Javascript
-* PHP
 * C#
 * SQL
+* HTML5 (HTML, CSS, JS)
+* PHP
 
 ## Esteban Lemus Peña
 ![](https://avatars1.githubusercontent.com/u/26074775?s=150&v=4)
